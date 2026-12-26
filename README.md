@@ -13,8 +13,8 @@ i made **lantern** to see how far you'd have to walk to get naloxone on campus a
 <details>
 <summary>see the map</summary>
 
-![green paths show where naloxone would be within a five-minute walk if the illini union stayed open until 12:15 am.](lantern.png)
+![campus map with the green street entrance of the illini union marked by a dot. the highlighted paths extend across green street and down the main quad.](lantern.png)
 
-<sub>map data © <a href="https://www.openstreetmap.org/copyright">openstreetmap contributors</a></sub>
+<sub>green paths are within a five-minute walk of the illini union. &nbsp; map data © <a href="https://www.openstreetmap.org/copyright">openstreetmap contributors</a></sub>
 
 </details>
