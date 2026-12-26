@@ -1,6 +1,6 @@
 ### hey, i'm aidan
 
-i'm a student at uiuc and a volunteer emt. i'm into cardiology and maps.
+i study at uiuc, work as an er tech, and volunteer as an emt. i'm into cardiology and maps.
 
 i built [ecg analyzer](https://github.com/ajmeier2/ecg-analyzer) to measure the time between heartbeats, then [tested it against two other detectors](https://github.com/ajmeier2/ecg-analyzer/tree/main/benchmarks#added-electrode-motion) on noisy recordings.
 
